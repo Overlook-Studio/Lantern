@@ -7,14 +7,14 @@
 <p align="center">
   <a href="https://github.com/Overlook-Studio/Lantern/releases/latest/download/Lantern-Windows-x64.zip"><strong>Download for Windows x64</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Overlook-Studio/Lantern/releases/latest/download/Lantern-Trailer.mp4">20-second trailer with sound</a>
+  <a href="https://github.com/Overlook-Studio/Lantern/releases/latest/download/Lantern-Trailer.mp4">Watch the 20-second demo</a>
   &nbsp; · &nbsp;
   <a href="#make-your-own">Create a filter</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Overlook-Studio/Lantern/releases/latest/download/Lantern-Trailer.mp4">
-    <img width="850" src="docs/demo.webp" alt="A scooter races along the coast, jumps over a Silver filter slider, and spins into a kaleidoscope.">
+    <img width="850" src="docs/demo.webp" alt="A cursor selects one display, adjusts Silver and compiles a shader as a cat rides a scooter in the preview.">
   </a>
 </p>
 
@@ -75,6 +75,6 @@ The editor passes graded RGB in `c`, normalized screen coordinates in `uv`, and 
 
 Install Node.js, Visual Studio 2022 with C++ desktop tools, MSBuild with Roslyn, and the Windows 11 SDK including C++/WinRT. Run `build.cmd` from the repository root. It generates the LUT and icon, then builds the native renderer and WPF client under `Dist`. Run `build.cmd stage` to build separately under `build\Lantern`.
 
-See [verification and architecture](docs/development.md) for testing details. The comparisons use a tram scene generated for Lantern. The trailer follows an original animated scooter ride, graded frame by frame with Lantern. The Video Editing Suite rendered the motion graphics and cut the film to *Promenade*, an original instrumental made in the Music Suite. The transitions and animated controls are part of the video edit.
+See [verification and architecture](docs/development.md) for testing details. The comparisons use a tram scene generated for Lantern. The demo recreates Lantern's controls in motion graphics. Lantern graded the scooter animation inside the preview frame by frame. The Video Editing Suite rendered the demo and cut it to *Promenade*, an original instrumental made in the Music Suite.
 
 <p align="center">Made by <a href="https://github.com/Overlook-Studio">Overlook Studio</a></p>
