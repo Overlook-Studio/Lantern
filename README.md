@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/Overlook-Studio/Lantern/releases/latest/download/Lantern-Trailer.mp4">
-    <img width="850" src="docs/demo.webp" alt="A warm LUT sweeps across a tram scene, followed by the filter studio, shader editor and a rotating kaleidoscope.">
+    <img width="850" src="docs/demo.webp" alt="A scooter races along the coast, jumps over a Silver filter slider, and spins into a kaleidoscope.">
   </a>
 </p>
 
@@ -75,6 +75,6 @@ The editor passes graded RGB in `c`, normalized screen coordinates in `uv`, and 
 
 Install Node.js, Visual Studio 2022 with C++ desktop tools, MSBuild with Roslyn, and the Windows 11 SDK including C++/WinRT. Run `build.cmd` from the repository root. It generates the LUT and icon, then builds the native renderer and WPF client under `Dist`. Run `build.cmd stage` to build separately under `build\Lantern`.
 
-See [verification and architecture](docs/development.md) for testing details. The tram scene was generated for Lantern. The demo uses a local rendering of the filters, animated transitions, and original sound effects. The transitions between shots are part of the video edit.
+See [verification and architecture](docs/development.md) for testing details. The comparisons use a tram scene generated for Lantern. The trailer follows an original animated scooter ride, graded frame by frame with Lantern. The Video Editing Suite rendered the motion graphics and cut the film to *Promenade*, an original instrumental made in the Music Suite. The transitions and animated controls are part of the video edit.
 
 <p align="center">Made by <a href="https://github.com/Overlook-Studio">Overlook Studio</a></p>
