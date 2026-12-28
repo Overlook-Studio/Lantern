@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Lantern">
+<defs>
+ <linearGradient id="case" x2=".3" y2="1"><stop stop-color="#292633"/><stop offset="1" stop-color="#101015"/></linearGradient>
+ <linearGradient id="sun" x1="0" x2=".72" y2="1"><stop stop-color="#fff3b4"/><stop offset=".5" stop-color="#ffbf62"/><stop offset="1" stop-color="#ff7245"/></linearGradient>
+ <linearGradient id="glass" x2=".2" y2="1"><stop stop-color="#fff3bd"/><stop offset="1" stop-color="#ffa346"/></linearGradient>
+</defs>
+<rect width="256" height="256" rx="58" fill="url(#case)"/>
+<path d="M103 62v-8a25 25 0 1 1 50 0v8" stroke="#ffd483" stroke-width="12" fill="none"/>
+<path d="M56 90 118 55q10-6 20 0l62 35q6 4 6 12l-12 76q-1 8-8 11l-50 25q-8 4-16 0l-50-25q-7-3-8-11l-12-76q-1-8 6-12Z" fill="url(#sun)"/>
+<path d="m51 93 77 22 78-22M128 112v104" fill="none" stroke="#1d1b22" stroke-width="11"/>
+<path d="M128 72C135 110 145 123 180 132C145 141 135 153 128 193C121 153 111 141 76 132C111 123 121 110 128 72Z" fill="#1d1b22" stroke="#1d1b22" stroke-linejoin="round" stroke-width="10"/>
+<path d="M128 93Q134 126 158 132Q134 138 128 171Q122 138 98 132Q122 126 128 93Z" fill="#fff2c5"/>
+</svg>

@@ -1,0 +1,16 @@
+build/
+Lantern/
+Dist/*.exe
+Dist/*.dll
+*.zip
+*.pdb
+*.obj
+*.exp
+*.lib
+*.dat
+*.wav
+*.mp4
+*.mov
+*.lnk
+.vs/
+*.user

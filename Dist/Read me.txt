@@ -1,0 +1,45 @@
+LANTERN   /   SDR display filters
+
+Open Lantern.exe, choose the display at the top and click Turn on.
+The window starts with the overlay off. Ctrl + Alt + L toggles it.
+Minimize while live to hide the panel in the tray. Double-click the
+amber icon to return. Closing Lantern removes the overlay.
+
+First Year combines the included warm 33-point 3D LUT with grain at
+24 changes per second, soft focus, halation, bloom and a vignette.
+Strength blends the entire look. Color > LUT mix changes only the LUT.
+Try 60–75% Strength for material already lit with lots of warm light.
+Double-click a slider to restore its neutral value.
+
+Each illustrated preset loads a complete look. Save look stores your
+current settings under My looks in %LOCALAPPDATA%\Lantern\Looks.
+Imported LUTs and shaders are referenced by path. Keep them in place.
+Selecting a new preset replaces unsaved settings.
+
+Drop a display-referred SDR .cube onto the panel, or use Load LUT.
+Use 3D RGB tables of size 2–129 with a 0–1 input range. Camera log
+conversion LUTs are designed for unprocessed footage and can produce
+very strong contrast on normal video. Reset to original before loading
+if you want just the LUT without film effects.
+
+Choose New filter to preview a blank or copied look. Hold to compare
+and use Save & use to add it to My looks. Your monitor stays unchanged
+while you preview.
+
+Shaders > New shader opens the HLSL editor. Try a template or edit
+an existing shader. Ctrl + Enter compiles a preview. Save & use adds
+the shader to Shaders > Load. Use Save look for the combined settings.
+
+Shaders > Load includes seven examples. Use only trusted code.
+A Lantern shader defines float3 Effect(float3 c, float2 uv, float seconds).
+c is the graded RGB color, uv is screen position in 0–1 coordinates.
+readScreen(uv) returns ungraded RGB. Shader mix blends the result.
+The editor checks compilation before saving. No .slangp or ReShade importer.
+
+Designed for Windows 11 x64, SDR, extended displays and windowed or
+borderless playback. Windows may mark the capture boundary. Protected
+video may appear black. Exclusive fullscreen may bypass the effect.
+Turn the overlay off if needed. No driver or system profile changes.
+The live overlay works locally and does not save or transmit your screen.
+Keep the entire folder together when moving the app.
+
